@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.log
+server/data/custom-docs.json
+server/data/users.json
+
